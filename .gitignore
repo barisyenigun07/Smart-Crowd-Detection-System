@@ -1,0 +1,6 @@
+yolov5/
+data/frames/
+fonts/
+
+.DS_STORE
+.idea
